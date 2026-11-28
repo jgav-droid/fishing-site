@@ -2,6 +2,16 @@
  "items": [
   {
    "kind": "access_source_changed",
+   "url": "https://parks.wa.gov/find-parks/state-parks/battle-ground-lake-state-park",
+   "water_ids": [
+    "wa-w-battle-ground-lake"
+   ],
+   "baseline_at": "2026-10-31",
+   "detected_at": "2026-11-28T20:02:47+00:00",
+   "note": "Official page text changed since the access review; re-verify the lake's access facts."
+  },
+  {
+   "kind": "access_source_changed",
    "url": "https://wdfw.wa.gov/fishing/locations/lowland-lakes/battle-ground-lake",
    "water_ids": [
     "wa-w-battle-ground-lake"
@@ -163,16 +173,6 @@
   },
   {
    "kind": "access_source_changed",
-   "url": "https://www.piercecountywa.gov/1336/Spanaway-Park",
-   "water_ids": [
-    "wa-w-spanaway-lake"
-   ],
-   "baseline_at": "2026-10-31",
-   "detected_at": "2026-11-25T21:44:38+00:00",
-   "note": "Official page text changed since the access review; re-verify the lake's access facts."
-  },
-  {
-   "kind": "access_source_changed",
    "url": "https://wdfw.wa.gov/fishing/locations/lowland-lakes/tanwax-lake",
    "water_ids": [
     "wa-w-tanwax-lake"
@@ -188,7 +188,7 @@
     "wa-w-angle-lake"
    ],
    "error": "HTTP 403 HTTP 403 Forbidden",
-   "detected_at": "2026-11-28T07:52:00+00:00",
+   "detected_at": "2026-11-28T20:04:54+00:00",
    "note": "Could not fetch (404/redirect/timeout); URL may have moved."
   },
   {
@@ -198,17 +198,7 @@
     "wa-w-lake-meridian"
    ],
    "error": "HTTP 403 HTTP 403 Forbidden",
-   "detected_at": "2026-11-28T07:52:00+00:00",
-   "note": "Could not fetch (404/redirect/timeout); URL may have moved."
-  },
-  {
-   "kind": "access_source_unreachable",
-   "url": "https://www.puyallupwa.gov/2503/Bradley-Lake-Park",
-   "water_ids": [
-    "wa-w-lake-bradley"
-   ],
-   "error": "HTTP None timed out",
-   "detected_at": "2026-11-28T07:52:00+00:00",
+   "detected_at": "2026-11-28T20:04:54+00:00",
    "note": "Could not fetch (404/redirect/timeout); URL may have moved."
   }
  ]
