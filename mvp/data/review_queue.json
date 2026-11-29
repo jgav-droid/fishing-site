@@ -2,16 +2,6 @@
  "items": [
   {
    "kind": "access_source_changed",
-   "url": "https://parks.wa.gov/find-parks/state-parks/battle-ground-lake-state-park",
-   "water_ids": [
-    "wa-w-battle-ground-lake"
-   ],
-   "baseline_at": "2026-10-31",
-   "detected_at": "2026-11-28T20:02:47+00:00",
-   "note": "Official page text changed since the access review; re-verify the lake's access facts."
-  },
-  {
-   "kind": "access_source_changed",
    "url": "https://wdfw.wa.gov/fishing/locations/lowland-lakes/battle-ground-lake",
    "water_ids": [
     "wa-w-battle-ground-lake"
@@ -123,6 +113,16 @@
   },
   {
    "kind": "access_source_changed",
+   "url": "https://cityoflacey.org/city-government/city-departments/parks-and-recreation/parks-and-facilities/municipal-parks/woodland-creek-community-park",
+   "water_ids": [
+    "wa-w-longs-pond"
+   ],
+   "baseline_at": "2026-10-31",
+   "detected_at": "2026-11-29T07:29:47+00:00",
+   "note": "Official page text changed since the access review; re-verify the lake's access facts."
+  },
+  {
+   "kind": "access_source_changed",
    "url": "https://cityoflakewood.us/american-lake-park/",
    "water_ids": [
     "wa-w-american-lake"
@@ -188,7 +188,7 @@
     "wa-w-angle-lake"
    ],
    "error": "HTTP 403 HTTP 403 Forbidden",
-   "detected_at": "2026-11-28T20:04:54+00:00",
+   "detected_at": "2026-11-29T07:30:51+00:00",
    "note": "Could not fetch (404/redirect/timeout); URL may have moved."
   },
   {
@@ -198,7 +198,7 @@
     "wa-w-lake-meridian"
    ],
    "error": "HTTP 403 HTTP 403 Forbidden",
-   "detected_at": "2026-11-28T20:04:54+00:00",
+   "detected_at": "2026-11-29T07:30:51+00:00",
    "note": "Could not fetch (404/redirect/timeout); URL may have moved."
   }
  ]
